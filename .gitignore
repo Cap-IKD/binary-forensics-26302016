@@ -1,0 +1,8 @@
+forensics
+forensics.exe
+*.exe
+*.o
+*.out
+recovery_report.txt
+.vscode/
+STUDENT_16.bin
